@@ -10,7 +10,7 @@ export default function Layout() {
           brand="KINETIC"
           button={{
             text: "Start Building",
-            href: "#hero"
+            href: "#contact"
           }}
         />
       </header>
